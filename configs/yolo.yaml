@@ -1,0 +1,8 @@
+model: yolo26n.pt
+epochs: 3
+imgsz: 640
+batch: 4
+device: cpu
+workers: 0
+seed: 42
+predict_conf: 0.05  
