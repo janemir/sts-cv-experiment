@@ -24,3 +24,8 @@ def test_series_stays_together():
 def test_video_frames_share_group():
     assert group_key("0 - 2025-04-16 16-59-56-449_00009570") == group_key(
         "0 - 2025-04-16 16-59-56-449_00026790")
+
+    
+def test_multilingual_screenshots_share_group():
+    assert group_key("Screenshot from 2023-06-05 14-31-50") == group_key(
+        "Снимок экрана от 2023-06-05 14-24-28")
