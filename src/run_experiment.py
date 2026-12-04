@@ -77,7 +77,7 @@ def train(config: dict, data: dict, data_root: Path, run_dir: Path,
 
     def on_epoch_end(trainer):
         step = trainer.epoch + 1
-        if step in logged:  
+        if step > trainer.epochs or step in logged:
             return
         logged.add(step)
         values = trainer.label_loss_items(trainer.tloss, prefix="train")
